@@ -1,0 +1,1 @@
+![background-image](doc/images/readme/DSC_7229-small.jpg)
